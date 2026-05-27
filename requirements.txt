@@ -1,0 +1,10 @@
+alpaca-py>=0.26.0
+groq>=0.9.0
+yfinance>=0.2.54
+pandas-ta>=0.3.14b0
+apscheduler>=3.10.4
+feedparser>=6.0.11
+pytz>=2024.1
+python-dotenv>=1.0.0
+numpy>=1.26.0
+requests>=2.32.0
